@@ -1,4 +1,4 @@
-Here's the updated privacy policy with that clarification included:
+
 
 ---
 
