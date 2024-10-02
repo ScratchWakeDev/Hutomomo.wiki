@@ -11,8 +11,8 @@ Hutomomo is a moderation tool designed to relay ban messages between Discord ser
 ## 2. Ban Reasoning and Proof
 
 When using Hutomomo to relay ban messages:
-- Users **must supply proof** in the ban reasoning. This can include relevant details or evidence to justify the ban.
-- Incomplete or insufficient ban reasoning without supporting evidence may result in restricted bot access.
+- While **proof is not required**, it is highly recommended as it will help other servers evaluate the ban.
+- If provided, **proof must adhere** to the rules and must not violate any of Discord’s policies or guidelines as well as Hutomomo's ToS.
 
 ## 3. Prohibited Activities
 
