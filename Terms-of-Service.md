@@ -1,4 +1,4 @@
-H# Hutomomo Discord Bot - Terms of Service
+# Hutomomo Discord Bot - Terms of Service
 
 **Last Updated: October 1, 2024**
 
